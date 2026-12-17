@@ -9,14 +9,19 @@
 <body>
     <p>Album</p>
     <h2>Carja01's Playlist</h2>
-    <Button id="StopMusic">Stop Music</Button>
+    <Button id="StopMusic" onclick="document.getElementById('VirusMP3').pause()","document.getElementById('PSoriginalMP3').pause()">Stop Music</Button>
 
     <p> #   Titel   (Extra Information)</p>
 
-    <div id="PSoriginal"><h3>    1.  Peace Sign  (Original)</h3></div>
+    <audio id="PSoriginalMP3" loop><source src="Boku no Hero Academia 2 Opening 1 - PIISU SAIN_default.mp3"></audio>
+    <div id="PSoriginal" onclick="document.getElementById('PSoriginalMP3').play()"><h3>    1.  Peace Sign  (Original)</h3></div>
+
     <div id="PSenglish"><h3>    2.  Peace Sign  (English version)</h3></div>
     <div id="Chase"><h3>    3.  Chase</h3></div>
-    <div id="Virus"><h3>    4.  Virus   (Beethoven)</h3></div>
+    
+    <audio id="VirusMP3" loop><source src="Beethoven Virus.mp3"></audio>
+    <div class="Virus" id="Virus" onclick="document.getElementById('VirusMP3').play()"><h3>    4.  Virus   (Beethoven)</h3></div> 
 
 </body>
+<script src="main.js"></script>
 </html>
